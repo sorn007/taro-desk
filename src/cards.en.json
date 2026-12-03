@@ -1,0 +1,486 @@
+{
+  "The Fool": {
+    "meaning": "New beginnings",
+    "description": "A traveller looks up with a flower in hand, a step from the cliff. His delight and the danger at his feet give this card its tension.",
+    "topics": {
+      "ภาพรวมชีวิต": {
+        "theme": "a first step",
+        "example": "You try a class where you know nobody."
+      },
+      "การงาน": {
+        "theme": "an unfamiliar role",
+        "example": "An invitation arrives before anyone has agreed on your responsibilities."
+      },
+      "การเงิน": {
+        "theme": "a new savings habit",
+        "example": "You set aside a small travel fund for the first time."
+      },
+      "ความรัก": {
+        "theme": "opening up",
+        "example": "You agree to meet someone new while taking time to get to know them."
+      }
+    }
+  },
+  "The Magician": {
+    "meaning": "Resourcefulness",
+    "description": "One hand points up and the other down. The four suit symbols on the table suggest turning available tools into action.",
+    "topics": {
+      "ภาพรวมชีวิต": {
+        "theme": "using your strengths",
+        "example": "You fix a shelf with tools already in the house."
+      },
+      "การงาน": {
+        "theme": "practical skill",
+        "example": "An old template saves the team a day of work."
+      },
+      "การเงิน": {
+        "theme": "making use of resources",
+        "example": "A baking skill earns a small first order."
+      },
+      "ความรัก": {
+        "theme": "speaking openly",
+        "example": "A shared hobby makes it easier to start a conversation."
+      }
+    }
+  },
+  "The High Priestess": {
+    "meaning": "Intuition",
+    "description": "The scroll rests partly hidden between two pillars. The image leaves room for what has yet to be said.",
+    "topics": {
+      "ภาพรวมชีวิต": {
+        "theme": "quiet observation",
+        "example": "You let a friend finish before responding."
+      },
+      "การงาน": {
+        "theme": "gathering information",
+        "example": "You ask for the full brief before accepting."
+      },
+      "การเงิน": {
+        "theme": "reading the fine print",
+        "example": "You notice a fee in the account terms."
+      },
+      "ความรัก": {
+        "theme": "listening closely",
+        "example": "A shorter reply prompts a gentle question about how your partner feels."
+      }
+    }
+  },
+  "The Empress": {
+    "meaning": "Nurture",
+    "description": "Wheat grows at the feet of a seated figure. The harvest draws attention to growth sustained by regular care.",
+    "topics": {
+      "ภาพรวมชีวิต": {
+        "theme": "steady care",
+        "example": "A plant puts out leaves after weeks of watering."
+      },
+      "การงาน": {
+        "theme": "nurturing ideas",
+        "example": "A junior colleague finds their footing with your support."
+      },
+      "การเงิน": {
+        "theme": "maintaining what you own",
+        "example": "A timely repair extends the life of an appliance."
+      },
+      "ความรัก": {
+        "theme": "small acts of care",
+        "example": "Remembering a favourite meal makes an ordinary evening special."
+      }
+    }
+  },
+  "The Emperor": {
+    "meaning": "Stability",
+    "description": "Ram heads decorate a solid throne. Authority here can mean providing a dependable structure.",
+    "topics": {
+      "ภาพรวมชีวิต": {
+        "theme": "setting boundaries",
+        "example": "Housemates agree on shared rules."
+      },
+      "การงาน": {
+        "theme": "clear responsibilities",
+        "example": "A stalled project moves once a decision maker is named."
+      },
+      "การเงิน": {
+        "theme": "a spending limit",
+        "example": "You agree a weekly household budget."
+      },
+      "ความรัก": {
+        "theme": "mutual boundaries",
+        "example": "You agree how to ask each other for time alone."
+      }
+    }
+  },
+  "The Hierophant": {
+    "meaning": "Guidance",
+    "description": "Two figures kneel before a teacher, with crossed keys at his feet. The scene connects belonging with the passing on of knowledge.",
+    "topics": {
+      "ภาพรวมชีวิต": {
+        "theme": "learning from experience",
+        "example": "A relative shows you a family recipe."
+      },
+      "การงาน": {
+        "theme": "mentorship",
+        "example": "A colleague explains why an established process exists."
+      },
+      "การเงิน": {
+        "theme": "understanding agreements",
+        "example": "You ask someone to explain an instalment plan."
+      },
+      "ความรัก": {
+        "theme": "shared traditions",
+        "example": "Before meeting family, you discuss which customs matter to each of you."
+      }
+    }
+  },
+  "The Lovers": {
+    "meaning": "Choice and connection",
+    "description": "Two people stand beneath a winged figure. Attraction and the values each person brings can both shape a bond.",
+    "topics": {
+      "ภาพรวมชีวิต": {
+        "theme": "choosing what matters",
+        "example": "Two appealing paths ask different things of you."
+      },
+      "การงาน": {
+        "theme": "shared priorities",
+        "example": "The team discusses quality and speed before committing."
+      },
+      "การเงิน": {
+        "theme": "shared goals",
+        "example": "Your household chooses one savings goal together."
+      },
+      "ความรัก": {
+        "theme": "aligning values",
+        "example": "A possible move opens a conversation about family and the life you want together."
+      }
+    }
+  },
+  "The Chariot": {
+    "meaning": "Direction",
+    "description": "Two contrasting sphinxes sit before one chariot. Moving forward calls for bringing competing demands into alignment.",
+    "topics": {
+      "ภาพรวมชีวิต": {
+        "theme": "finding direction",
+        "example": "You adjust your route to reach a planned stop."
+      },
+      "การงาน": {
+        "theme": "coordination",
+        "example": "Sales and production agree on delivery criteria."
+      },
+      "การเงิน": {
+        "theme": "pursuing a target",
+        "example": "You choose a monthly amount for a savings goal."
+      },
+      "ความรัก": {
+        "theme": "moving together",
+        "example": "A long-distance couple finds a date both can visit."
+      }
+    }
+  },
+  "Strength": {
+    "meaning": "Gentle courage",
+    "description": "A woman rests her hands on a lion. Her composure offers a picture of courage that makes room for patience.",
+    "topics": {
+      "ภาพรวมชีวิต": {
+        "theme": "patience",
+        "example": "You keep practising after a frustrating mistake."
+      },
+      "การงาน": {
+        "theme": "handling pressure",
+        "example": "You listen to an upset colleague before responding."
+      },
+      "การเงิน": {
+        "theme": "restraint",
+        "example": "You leave an impulse purchase in the cart overnight."
+      },
+      "ความรัก": {
+        "theme": "staying gentle",
+        "example": "You pause an argument and return when both of you feel heard."
+      }
+    }
+  },
+  "The Hermit": {
+    "meaning": "Reflection",
+    "description": "A star shines inside the lantern held aloft. Its light suggests both seeking a path and helping another person find one.",
+    "topics": {
+      "ภาพรวมชีวิต": {
+        "theme": "time for reflection",
+        "example": "You silence notifications to consider what matters."
+      },
+      "การงาน": {
+        "theme": "seeking perspective",
+        "example": "You speak with someone who changed careers."
+      },
+      "การเงิน": {
+        "theme": "reviewing the details",
+        "example": "You sit down with several months of statements."
+      },
+      "ความรัก": {
+        "theme": "personal space",
+        "example": "After a busy week together you ask for a quiet day to reflect."
+      }
+    }
+  },
+  "Wheel of Fortune": {
+    "meaning": "Changing circumstances",
+    "description": "A sphinx sits above a turning wheel. A change in circumstances can open a route that effort alone could not create.",
+    "topics": {
+      "ภาพรวมชีวิต": {
+        "theme": "adapting to change",
+        "example": "A place opens on a trip you thought was full."
+      },
+      "การงาน": {
+        "theme": "new openings",
+        "example": "An available teammate lets a paused project resume."
+      },
+      "การเงิน": {
+        "theme": "variable income",
+        "example": "A delayed payment changes the timing of a purchase."
+      },
+      "ความรัก": {
+        "theme": "changing rhythms",
+        "example": "Different schedules prompt you to plan a new time to meet."
+      }
+    }
+  },
+  "Justice": {
+    "meaning": "Fairness",
+    "description": "Scales in one hand and a sword in the other bring evidence and decision together.",
+    "topics": {
+      "ภาพรวมชีวิต": {
+        "theme": "weighing evidence",
+        "example": "You hear both sides of a disagreement."
+      },
+      "การงาน": {
+        "theme": "fair evaluation",
+        "example": "You review the evidence before giving feedback."
+      },
+      "การเงิน": {
+        "theme": "settling accounts",
+        "example": "Receipts help friends split travel costs fairly."
+      },
+      "ความรัก": {
+        "theme": "reciprocity",
+        "example": "You revisit an agreement and ask whether it still feels fair to both of you."
+      }
+    }
+  },
+  "The Hanged Man": {
+    "meaning": "A different perspective",
+    "description": "A figure hangs by one foot with a calm expression and a halo. A pause can bring a different view of a familiar problem.",
+    "topics": {
+      "ภาพรวมชีวิต": {
+        "theme": "a useful pause",
+        "example": "A delay reveals an overlooked option."
+      },
+      "การงาน": {
+        "theme": "reframing a question",
+        "example": "While waiting for feedback you reread the brief as a customer."
+      },
+      "การเงิน": {
+        "theme": "delaying a purchase",
+        "example": "You compare long-term costs before buying."
+      },
+      "ความรัก": {
+        "theme": "seeing another perspective",
+        "example": "You give someone time to answer and consider their side."
+      }
+    }
+  },
+  "Death": {
+    "meaning": "Transition",
+    "description": "An armoured skeleton rides past people of different ranks, with light beyond two towers. An ending changes what can come next.",
+    "topics": {
+      "ภาพรวมชีวิต": {
+        "theme": "letting go",
+        "example": "Packing after a move reveals what you want to carry forward."
+      },
+      "การงาน": {
+        "theme": "closing a chapter",
+        "example": "A team hands over its final work and records lessons."
+      },
+      "การเงิน": {
+        "theme": "ending an obligation",
+        "example": "You cancel a regular expense that no longer serves you."
+      },
+      "ความรัก": {
+        "theme": "changing an old pattern",
+        "example": "You replace sarcastic remarks with a direct conversation about needs."
+      }
+    }
+  },
+  "Temperance": {
+    "meaning": "Balance",
+    "description": "Water passes between two cups while one foot rests on land and one in water. Adjustment takes attention and practice.",
+    "topics": {
+      "ภาพรวมชีวิต": {
+        "theme": "small adjustments",
+        "example": "You gradually shift your sleep schedule."
+      },
+      "การงาน": {
+        "theme": "coordination",
+        "example": "A team trials fewer meetings and checks the effect."
+      },
+      "การเงิน": {
+        "theme": "balancing expenses",
+        "example": "You shift money between budget categories."
+      },
+      "ความรัก": {
+        "theme": "finding a rhythm",
+        "example": "You experiment with calls and messages until both feel comfortable."
+      }
+    }
+  },
+  "The Devil": {
+    "meaning": "Attachments",
+    "description": "Two figures are chained beneath a horned figure. The chains invite a closer look at habits and pressures that restrict choice.",
+    "topics": {
+      "ภาพรวมชีวิต": {
+        "theme": "noticing habits",
+        "example": "You notice how much time late-night scrolling takes."
+      },
+      "การงาน": {
+        "theme": "examining obligations",
+        "example": "You ask why you always accept another urgent task."
+      },
+      "การเงิน": {
+        "theme": "recurring commitments",
+        "example": "A statement reveals subscriptions you have forgotten."
+      },
+      "ความรัก": {
+        "theme": "recognising attachment",
+        "example": "Checking a partner's online status sparks a conversation about trust."
+      }
+    }
+  },
+  "The Tower": {
+    "meaning": "Disruption",
+    "description": "Lightning strikes a tower and its crown falls. Something once taken for granted suddenly needs reconsideration.",
+    "topics": {
+      "ภาพรวมชีวิต": {
+        "theme": "changing plans",
+        "example": "Heavy rain forces an event indoors."
+      },
+      "การงาน": {
+        "theme": "contingency planning",
+        "example": "A failed system sends the team to its backup plan."
+      },
+      "การเงิน": {
+        "theme": "an unexpected expense",
+        "example": "Two appliances need attention in the same week."
+      },
+      "ความรัก": {
+        "theme": "revisiting plans",
+        "example": "A move is postponed and you discuss what you can still do together."
+      }
+    }
+  },
+  "The Star": {
+    "meaning": "Hope",
+    "description": "A figure pours water onto land and into a pool. Waite records both loss and hope, which can coexist during recovery.",
+    "topics": {
+      "ภาพรวมชีวิต": {
+        "theme": "recovering hope",
+        "example": "You return to something you enjoy after a difficult day."
+      },
+      "การงาน": {
+        "theme": "renewed motivation",
+        "example": "Another opening interests you after an unsuccessful application."
+      },
+      "การเงิน": {
+        "theme": "a realistic goal",
+        "example": "Small deposits begin to add up again."
+      },
+      "ความรัก": {
+        "theme": "rebuilding trust",
+        "example": "A simple check-in reopens conversation after a disagreement."
+      }
+    }
+  },
+  "The Moon": {
+    "meaning": "Uncertainty",
+    "description": "A path leads between towers under moonlight. Shapes are visible but their meaning can be hard to judge.",
+    "topics": {
+      "ภาพรวมชีวิต": {
+        "theme": "checking assumptions",
+        "example": "You wait to hear from someone who witnessed an event."
+      },
+      "การงาน": {
+        "theme": "clarifying information",
+        "example": "A rumour about a manager prompts you to check the source."
+      },
+      "การเงิน": {
+        "theme": "checking charges",
+        "example": "You request an itemised bill before paying."
+      },
+      "ความรัก": {
+        "theme": "clearing up uncertainty",
+        "example": "An unread message worries you until you discuss what happened."
+      }
+    }
+  },
+  "The Sun": {
+    "meaning": "Clarity and joy",
+    "description": "A child rides a white horse beneath the sun. Joy can be as immediate as seeing and sharing a small achievement.",
+    "topics": {
+      "ภาพรวมชีวิต": {
+        "theme": "enjoying progress",
+        "example": "You celebrate a small win at home."
+      },
+      "การงาน": {
+        "theme": "sharing results",
+        "example": "You see someone using the work you helped create."
+      },
+      "การเงิน": {
+        "theme": "seeing progress",
+        "example": "Your combined balances show a savings goal has been reached."
+      },
+      "ความรัก": {
+        "theme": "shared joy",
+        "example": "An unhurried walk reminds you how easily you laugh together."
+      }
+    }
+  },
+  "Judgement": {
+    "meaning": "Renewal",
+    "description": "People rise in answer to a trumpet. A call, decision or new piece of information can prompt a fresh response.",
+    "topics": {
+      "ภาพรวมชีวิต": {
+        "theme": "reassessment",
+        "example": "New information brings an old goal back into focus."
+      },
+      "การงาน": {
+        "theme": "a second look",
+        "example": "A team reconsiders a proposal it had put aside."
+      },
+      "การเงิน": {
+        "theme": "reviewing decisions",
+        "example": "A new balance statement prompts a repayment review."
+      },
+      "ความรัก": {
+        "theme": "a fresh conversation",
+        "example": "After time apart you discuss what was left unsaid."
+      }
+    }
+  },
+  "The World": {
+    "meaning": "Completion",
+    "description": "A figure stands within a wreath, with four figures around the corners. Completion can also mark the start of a journey.",
+    "topics": {
+      "ภาพรวมชีวิต": {
+        "theme": "completing a chapter",
+        "example": "You gather photographs after a long-planned trip."
+      },
+      "การงาน": {
+        "theme": "a finished project",
+        "example": "At handover you see all parts of the work together."
+      },
+      "การเงิน": {
+        "theme": "reaching a milestone",
+        "example": "Your final instalment invites a look at what worked."
+      },
+      "ความรัก": {
+        "theme": "recognising a shared journey",
+        "example": "An anniversary becomes a chance to reflect and choose your next step."
+      }
+    }
+  }
+}
